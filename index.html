@@ -18,7 +18,6 @@
   figure img { width: 100%; border-radius: 6px; display: block; }
   figcaption { font-size: 13px; margin-top: 6px; line-height: 1.5; }
   .price { color: #b3541e; font-weight: bold; }
-  .empty { background: #eee; border-radius: 6px; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; color: #999; font-size: 14px; }
   footer { text-align: center; font-size: 12px; color: #888; padding: 20px; }
 </style>
 </head>
@@ -31,38 +30,50 @@
   <h2 class="month">2026年12月</h2>
 
   <section class="day">
-    <h3>12月4日（金）</h3>
+    <h3>12月8日（火）</h3>
     <div class="grid">
       <figure>
-        <img data-b64="data/genkiset.b64" alt="元気セット">
-        <figcaption><span class="price">600円 元気セット</span><br>白ネギの豚肉巻き／秋じゃがの揚げ煮／人参とじゃこのしりしり／ごぼう、れんこん、こんにゃくの煮もの／ほうれん草のごま和え／うの花</figcaption>
+        <img data-b64="data/2026-12-08-genkiset.b64" alt="元気セット">
+        <figcaption><span class="price">600円 元気セット</span><br>エビのうま煮／ブロッコリーのバターソテー／大豆入りひじき煮／マーボー豆腐／ネギ焼き／煮たまご</figcaption>
       </figure>
       <figure>
-        <img data-b64="data/dish1.b64" alt="里芋とイカ煮と煮豆">
-        <figcaption>里芋とイカ煮 <span class="price">500円</span>／煮豆 <span class="price">400円</span></figcaption>
+        <img data-b64="data/2026-12-08-dish1.b64" alt="ふき煮ワカメ添え">
+        <figcaption>ふき煮ワカメ添え <span class="price">600円</span></figcaption>
       </figure>
       <figure>
-        <img data-b64="data/dish2.b64" alt="ブリカマ大根とカブの一夜漬け">
-        <figcaption>ブリカマ大根 <span class="price">700円</span>／カブの一夜漬け <span class="price">300円</span></figcaption>
+        <img data-b64="data/2026-12-08-dish2.b64" alt="レバニラもやし">
+        <figcaption>レバニラもやし <span class="price">600円</span></figcaption>
       </figure>
       <figure>
-        <img data-b64="data/dish3.b64" alt="豆腐ステーキ 豚こまソース">
-        <figcaption>豆腐ステーキ 豚こまソース <span class="price">400円</span></figcaption>
+        <img data-b64="data/2026-12-08-dish3.b64" alt="肉じゃがとカブの千枚漬け">
+        <figcaption>肉じゃが <span class="price">400円</span>／カブの千枚漬け <span class="price">300円</span></figcaption>
       </figure>
     </div>
   </section>
 
   <section class="day">
-    <h3>12月8日（火）</h3>
+    <h3>12月4日（金）</h3>
     <div class="grid">
-      <div class="empty">準備中</div>
-      <div class="empty">準備中</div>
-      <div class="empty">準備中</div>
-      <div class="empty">準備中</div>
+      <figure>
+        <img data-b64="data/2026-12-04-genkiset.b64" alt="元気セット">
+        <figcaption><span class="price">600円 元気セット</span><br>白ネギの豚肉巻き／秋じゃがの揚げ煮／人参とじゃこのしりしり／ごぼう、れんこん、こんにゃくの煮もの／ほうれん草のごま和え／うの花</figcaption>
+      </figure>
+      <figure>
+        <img data-b64="data/2026-12-04-dish1.b64" alt="里芋とイカ煮と煮豆">
+        <figcaption>里芋とイカ煮 <span class="price">500円</span>／煮豆 <span class="price">400円</span></figcaption>
+      </figure>
+      <figure>
+        <img data-b64="data/2026-12-04-dish2.b64" alt="ブリカマ大根とカブの一夜漬け">
+        <figcaption>ブリカマ大根 <span class="price">700円</span>／カブの一夜漬け <span class="price">300円</span></figcaption>
+      </figure>
+      <figure>
+        <img data-b64="data/2026-12-04-dish3.b64" alt="豆腐ステーキ 豚こまソース">
+        <figcaption>豆腐ステーキ 豚こまソース <span class="price">400円</span></figcaption>
+      </figure>
     </div>
   </section>
 </main>
-<footer>セカンドキッチン 過去のメニュー（試作ページ）</footer>
+<footer>セカンドキッチン 過去のメニュー</footer>
 <script>
 document.querySelectorAll('img[data-b64]').forEach(function(img){
   fetch(img.getAttribute('data-b64')).then(function(r){return r.text();}).then(function(t){
